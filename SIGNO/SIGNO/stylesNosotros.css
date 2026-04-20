@@ -1,0 +1,873 @@
+/* ==========================================
+   ESTILOS GENERALES PÁGINA NOSOTROS
+   ========================================== */
+
+.about-hero {
+    padding: 180px 0 100px;
+    background: linear-gradient(135deg, var(--signo-navy) 0%, var(--signo-green) 100%);
+    text-align: center;
+}
+
+.about-content {
+    padding: 80px 0;
+    background: var(--bg);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text h2 {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* ==========================================
+   SECCIÓN VALORES
+   ========================================== */
+
+.values-section {
+    padding: 80px 0;
+    background: var(--bg-alt);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    padding: 40px;
+    background: var(--card);
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent);
+}
+
+/* ==========================================
+   SECCIÓN EL EQUIPO
+   ========================================== */
+
+.team-section {
+    padding: 80px 0;
+    background-color: #072b4d;
+    color: #fff;
+}
+
+.team-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    margin-bottom: 50px;
+    text-align: left;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.team-image-wrapper {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    margin-bottom: 15px;
+    background-color: #151922;
+}
+
+.team-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.team-card:hover img {
+    filter: grayscale(0%);
+}
+
+.team-info h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.team-info .role {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.4;
+}
+
+/* ==========================================
+   SECCIÓN BANNER (IMPACTO) - FULL WIDTH
+   ========================================== */
+
+.impact-section.full-bleed-photo {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden;
+    background-color: var(--bg);
+}
+
+.impact-image-container {
+    width: 100vw !important;
+    height: 70vh !important;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+    overflow: hidden;
+}
+
+.impact-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    image-rendering: auto;
+}
+
+/* ==========================================
+   SECCIÓN EXPANDIDA (ESTADÍSTICAS)
+   ========================================== */
+
+.wide-info-section {
+    width: 100% !important;
+    background-color: #0b0d11 !important;
+    padding: 40px 0 !important; 
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    display: block !important;
+    overflow: hidden;
+}
+
+.wide-container {
+    max-width: 96% !important; 
+    width: 96% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+.wide-grid {
+    display: grid !important;
+    grid-template-columns: 1.6fr 0.4fr !important; 
+    gap: 30px !important;
+    align-items: center;
+}
+
+.display-title {
+    font-size: clamp(2rem, 4.5vw, 3.8rem) !important; 
+    font-weight: 800;
+    line-height: 1.1 !important;
+    letter-spacing: -0.04em;
+    color: #fff !important;
+    margin: 0 !important;
+    text-align: left;
+}
+
+.wide-text-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.wide-text-side p {
+    font-size: 1rem !important;
+    color: var(--muted);
+    line-height: 1.4;
+    margin-bottom: 20px !important;
+}
+
+.stats-grid {
+    display: flex;
+    gap: 25px !important;
+}
+
+.stat-number {
+    font-size: 2rem !important;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.stat-label {
+    font-size: 0.7rem !important;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+/* ==========================================
+   SECCIÓN UBICACIÓN
+   ========================================== */
+
+.location-section {
+    padding: 80px 0;
+    background-color: #ffffff;
+    color: #111;
+}
+
+.location-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 800;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.location-info {
+    margin-bottom: 40px;
+}
+
+.location-info .address {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contact-methods {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #111;
+    transition: color 0.3s ease;
+}
+
+.contact-item:hover {
+    color: var(--signo-blue);
+}
+
+.contact-item svg {
+    width: 20px;
+    height: 20px;
+}
+
+.map-container {
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #eee;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    line-height: 0;
+}
+
+.map-container iframe {
+    filter: grayscale(20%) contrast(1.1);
+}
+
+/* ==========================================
+   MEDIA QUERIES (RESPONSIVE)
+   ========================================== */
+
+@media (max-width: 1024px) {
+    .wide-grid {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+    }
+    .display-title {
+        text-align: center;
+        font-size: 2.5rem !important;
+    }
+    .stats-grid {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-hero { padding-top: 140px; }
+    
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .contact-methods {
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .impact-image-container {
+        height: 50vh !important;
+    }
+}
+
+/* --- NUEVO HERO MINIMALISTA Y BAJO --- */
+.about-hero-minimal {
+    padding: 120px 0 60px; /* Altura reducida (más espacio arriba por el header) */
+    background-color: #000000 !important; /* Fondo negro absoluto */
+    text-align: center;
+    border-bottom: 1px solid var(--line);
+}
+
+.hero-minimal-container {
+    max-width: 1000px !important; /* Estrechamos para que el texto sea más elegante */
+}
+
+.hero-minimal-title {
+    font-size: clamp(2rem, 5vw, 3.5rem) !important;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+    margin: 20px 0;
+    letter-spacing: -0.03em;
+}
+
+.hero-minimal-subtitle {
+    font-size: clamp(1rem, 2vw, 1.4rem) !important;
+    font-weight: 400;
+    color: var(--muted);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* Estilo para las palabras clave (Dorado Signo) */
+.about-hero-minimal .highlight {
+    color: var(--accent) !important; /* Tu dorado corporativo */
+    font-weight: 800;
+}
+
+/* Ajuste para que el eyebrow se vea bien sobre negro */
+.about-hero-minimal .eyebrow {
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-hero-minimal {
+        padding: 100px 0 40px;
+    }
+    .hero-minimal-title {
+        font-size: 2.2rem !important;
+    }
+}
+
+/* --- CORRECCIÓN DEFINITIVA HERO --- */
+
+.hero-fix {
+    width: 100% !important;
+    max-width: 100% !important;
+    background-color: #000000 !important; /* Fondo negro */
+    padding: 160px 0 80px !important; /* Altura acortada */
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    overflow: visible !important; /* CLAVE: Nada puede tapar el texto */
+    display: block !important;
+}
+
+.hero-container-fix {
+    width: 90% !important;
+    max-width: 1000px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-fix .eyebrow {
+    color: var(--accent) !important;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 20px !important;
+}
+
+.hero-main-title {
+    font-size: clamp(2.2rem, 5vw, 3.8rem) !important;
+    font-weight: 800;
+    line-height: 1.1 !important;
+    color: #ffffff !important; /* Texto principal siempre blanco */
+    margin: 0 0 25px 0 !important;
+    letter-spacing: -0.02em;
+}
+
+.hero-subtitle-fix {
+    font-size: clamp(1rem, 2vw, 1.2rem) !important;
+    font-weight: 400;
+    color: #aab3c2 !important; /* Un gris suave */
+    max-width: 800px;
+    margin: 0 auto !important;
+    line-height: 1.6;
+}
+
+/* Palabras clave destacadas (Dorado Signo) */
+.hero-fix .highlight {
+    color: var(--accent) !important; /* Tu color #d8b46a */
+    font-weight: 800;
+}
+
+/* Ajuste Responsivo para Móviles */
+@media (max-width: 768px) {
+    .hero-fix {
+        padding: 120px 0 60px !important; /* Más compacto en móvil */
+    }
+    .hero-main-title {
+        font-size: 2.2rem !important;
+    }
+}
+
+/* --- SOLUCIÓN DEFINITIVA AL RECTÁNGULO --- */
+
+.hero-clean {
+    background: #000000 !important; /* Fondo negro puro obligatorio */
+    padding: 140px 0 60px !important; 
+    text-align: center;
+    width: 100% !important;
+    display: block !important;
+    position: relative;
+    overflow: hidden; /* Corta cualquier residuo visual */
+    border: none !important;
+}
+
+.eyebrow-gold {
+    color: var(--accent) !important;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.hero-title-clean {
+    color: #ffffff !important;
+    font-size: clamp(2rem, 5vw, 3.5rem) !important;
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 950px;
+    margin: 0 auto 25px !important;
+}
+
+.hero-subtitle-clean {
+    color: #aab3c2 !important;
+    font-size: clamp(1rem, 2vw, 1.3rem) !important;
+    max-width: 800px;
+    margin: 0 auto !important;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+/* Resaltado Dorado */
+.hero-clean .highlight {
+    color: var(--accent) !important;
+    font-weight: 800;
+}
+
+/* Eliminar residuos de clases antiguas que causan el rectángulo */
+.about-hero, .hero-fix, .hero-final {
+    display: none !important;
+}
+
+.hero-clean {
+  position: relative;
+}
+
+.hero-clean::before {
+  z-index: -1;
+}
+
+.highlight {
+  color: #d4af37; /* dorado por ejemplo */
+  background: none;
+}
+
+/* --- SECCIÓN EXPERIENCIA DINÁMICA --- */
+
+.experience-section {
+    background-color: #000000; /* Fondo negro para continuidad */
+    padding: 80px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.experience-grid {
+    max-width: 1000px !important;
+    margin: 0 auto;
+}
+
+.experience-content {
+    text-align: left; /* Alineación a la izquierda para mejor lectura de bloques largos */
+}
+
+.experience-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: #ffffff;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 15px 0 40px 0;
+}
+
+.experience-text p {
+    font-size: 1.15rem;
+    color: #aab3c2;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Destacado especial para Signo Furniture */
+.furniture-box {
+    margin-top: 40px;
+    padding: 30px;
+    background: rgba(216, 180, 106, 0.05); /* Fondo dorado muy sutil */
+    border-left: 3px solid var(--accent); /* Línea dorada lateral */
+    border-radius: 4px;
+}
+
+.furniture-box p {
+    margin-bottom: 0;
+    color: #ffffff;
+    font-style: italic;
+}
+
+/* Reutilizamos el highlight dorado */
+.experience-section .highlight {
+    color: var(--accent) !important;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .experience-section {
+        padding: 60px 20px;
+    }
+    .experience-title {
+        font-size: 1.8rem;
+    }
+}
+
+.experience-section {
+    position: relative;
+    background-color: #000000;
+    /* REEMPLAZA 'imagen/tu-foto.jpg' por la ruta de tu imagen */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('imagen/impacto.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efecto Parallax opcional */
+    padding: 100px 0;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.experience-grid {
+    position: relative;
+    z-index: 2; /* Asegura que el texto esté por encima del fondo */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.experience-title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.furniture-box {
+    background: rgba(255, 255, 255, 0.05); /* Fondo muy sutil para legibilidad */
+    backdrop-filter: blur(5px); /* Efecto de cristal esmerilado */
+    padding: 40px;
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+}
+
+.experience-text p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+.experience-section .highlight {
+    color: var(--accent) !important;
+    font-weight: 800;
+}
+
+/* --- SECCIÓN HISTORIA DINÁMICA --- */
+.history-timeline {
+    background-color: #0b0d11;
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.timeline-main-title {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+}
+
+/* Navegación de años */
+.timeline-nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 20px;
+}
+
+.nav-item {
+    background: none;
+    border: none;
+    color: #666;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-item.active {
+    color: var(--accent);
+}
+
+.nav-item.active::after {
+    content: '';
+    position: absolute;
+    bottom: -22px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--accent);
+}
+
+/* Slider */
+.timeline-slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.timeline-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.timeline-slide {
+    min-width: 100%;
+    padding: 0 10px;
+}
+
+.slide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.slide-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.year-label {
+    color: var(--accent);
+    font-weight: 800;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.slide-content h3 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.slide-content p {
+    color: #aab3c2;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .slide-grid { grid-template-columns: 1fr; }
+    .slide-image img { height: 250px; }
+    .timeline-nav { gap: 20px; }
+}
+
+.timeline-nav {
+    display: flex;
+    justify-content: flex-start; /* Permite scroll si hay muchos */
+    gap: 30px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 20px;
+    overflow-x: auto; /* Scroll lateral para los años */
+    scrollbar-width: none; /* Ocultar barra en Firefox */
+}
+
+.timeline-nav::-webkit-scrollbar {
+    display: none; /* Ocultar barra en Chrome/Safari */
+}
+
+.nav-item {
+    flex: 0 0 auto; /* Evita que los años se encojan */
+    background: none;
+    border: none;
+    color: #555;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-item.active {
+    color: var(--accent) !important;
+    transform: scale(1.2);
+}
+
+/* --- ESTILOS PARA DIAPOSITIVA DOBLE (2020) --- */
+
+.slide-double-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 40px;
+    align-items: start;
+    width: 100%;
+}
+
+.double-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Ajustamos el tamaño de las imágenes en la vista doble para que no ocupen demasiado */
+.slide-2020 .slide-image img {
+    height: 300px; /* Un poco más bajas para que quepan ambas */
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Responsive: En móviles volvemos a una sola columna */
+@media (max-width: 992px) {
+    .slide-double-grid {
+        grid-template-columns: 1fr;
+        gap: 60px; /* Espacio entre el bloque de arriba y el de abajo */
+    }
+    
+    .slide-2020 {
+        overflow-y: auto; /* Permite scroll interno si el contenido es muy alto */
+        max-height: 80vh;
+    }
+}
+
+.timeline-nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    /* --- CAMBIOS PARA DEJARLO FIJO --- */
+    position: sticky; 
+    top: 80px; /* Ajusta este valor según la altura de tu menú principal */
+    z-index: 100; /* Asegura que pase por encima de las imágenes */
+    background-color: #0b0d11; /* Mismo fondo que la sección para que no se vea transparente al subir */
+    padding: 20px 10px; 
+    /* ---------------------------------- */
+    margin-bottom: 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+/* Opcional: añade una ligera sombra cuando se pegue para dar profundidad */
+.timeline-nav {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.timeline-nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    /* --- VOLVEMOS A POSICIÓN ESTÁTICA --- */
+    position: relative; /* Ya no es sticky ni fixed */
+    z-index: 10;
+    background-color: transparent; /* Quitamos el fondo sólido si quieres que integre mejor */
+    padding: 20px 0; 
+    /* ---------------------------------- */
+    margin-bottom: 50px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.history-timeline {
+    background-color: #0b0d11;
+    padding: 100px 0;
+    overflow: hidden; /* Volvemos a poner hidden para que el track no se salga */
+    position: relative;
+}
+
+.timeline-nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+    position: relative;
+    z-index: 10;
+    background-color: transparent;
+    padding: 10px 0; /* Reducimos el padding interno para que la barra sea más fina */
+    
+    /* AUMENTA ESTE VALOR: controla la distancia con la imagen */
+    margin-bottom: 80px; 
+    
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.timeline-nav {
+    display: flex !important;
+    justify-content: flex-start !important;
+    gap: 30px !important;
+    /* ESTO ES LO QUE EVITA QUE SE MUEVA */
+    position: relative !important; 
+    top: 0 !important; 
+    transform: none !important;
+    /* ---------------------------------- */
+    margin-bottom: 100px !important; /* Espacio de sobra para no tapar fotos */
+    padding: 20px 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    overflow-x: auto;
+    width: 100%;
+    background: none !important;
+}

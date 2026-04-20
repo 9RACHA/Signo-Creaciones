@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre Nosotros | Signo Creaciones</title>
+    <link rel="icon" type="image/jpeg" href="imagen/LOGO-IDENTIDAD-DEL-SITIO.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="stylesNosotros.css" />
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="imagen/logo 2026.png" alt="Signo Creaciones" class="logo-img">
+            </a>
+            <button class="menu-btn" id="menuBtn">☰</button>
+            <nav class="menu" id="menu">
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#proyectos">Proyectos</a>
+                <a href="SobreNosotros.html">Nosotros</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+<section class="impact-section full-bleed-photo">
+    <div class="impact-image-container">
+        <img src="imagen/Banner.webp" alt="Instalación de Signo Creaciones" class="impact-img" loading="eager">
+    </div>
+</section>
+
+     <section class="hero-clean">
+    <div class="container">
+        <p class="eyebrow-gold">Nuestra Historia</p>
+        <h1 class="hero-title-clean">
+            En <span class="highlight">Signo</span> encontrarás un equipo de profesionales volcados en desarrollar ideas con <span class="highlight">personalidad</span> propia.
+        </h1>
+        <h3 class="hero-subtitle-clean">
+            Nos gusta lo que hacemos y nos gusta que nuestro trabajo satisfaga las necesidades de nuestros clientes con máxima <span class="highlight">calidad</span>.
+        </h3>
+    </div>
+</section>
+
+<section class="experience-section">
+    <div class="container experience-grid">
+        <div class="experience-content">
+            <p class="eyebrow-gold">Trayectoria</p>
+            <h2 class="experience-title">Llevamos <span class="highlight">30 años</span> dando vida a tus ideas.</h2>
+            <div class="experience-text">
+                <div class="furniture-box">
+                    <p>El equipo de <strong>Signo Creaciones</strong> está formado por profesionales con más de 30 años de experiencia en múltiples disciplinas relacionadas con las artes gráficas.</p>
+                    <p>Implantados en Galicia, <strong>Signo Creaciones</strong> tiene alcance a todo el territorio nacional, conceptualizando y fabricando proyectos únicos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        
+
+      <section class="history-timeline">
+    <div class="container">
+        <p class="eyebrow-gold">Evolución</p>
+        <h2 class="timeline-main-title">Nuestra historia</h2>
+        
+        <div class="timeline-wrapper">
+            <div class="timeline-nav" id="timelineNav">
+                <button class="nav-item active" onclick="moveTimeline(0)">2014</button>
+                <button class="nav-item" onclick="moveTimeline(1)">2015</button>
+                <button class="nav-item" onclick="moveTimeline(2)">2016</button>
+                <button class="nav-item" onclick="moveTimeline(3)">2017</button>
+                <button class="nav-item" onclick="moveTimeline(4)">2018</button>
+                <button class="nav-item" onclick="moveTimeline(5)">2019</button>
+                <button class="nav-item" onclick="moveTimeline(6)">2020</button>
+                <button class="nav-item" onclick="moveTimeline(7)">2021</button>
+                <button class="nav-item" onclick="moveTimeline(8)">2022</button>
+                <button class="nav-item" onclick="moveTimeline(9)">2023</button>
+                <button class="nav-item" onclick="moveTimeline(10)">2024</button>
+                <button class="nav-item" onclick="moveTimeline(11)">2025</button>
+            </div>
+
+            <div class="timeline-slider">
+                <div class="timeline-track" id="timelineTrack">
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2014.webp" alt="2014"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2014</span>
+                                <h3>El Nacimiento</h3>
+                                <p>Nace Signo Creaciones en Viveiro. Comienza nuestro trabajo para <strong>Resurrection Fest</strong> y otros festivales.</p> 
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2015.webp" alt="2015"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2015</span>
+                                <h3>Etapa de crecimiento</h3>
+                                <p>Contratamos la rotulación de todas las Residencias <strong>DomusVi</strong> de Galicia, fabricando rótulos, vinilos y señalética.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2016.webp" alt="2016"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2016</span>
+                                <h3>Estabilidad</h3>
+                                <p> nuestra producción y ampliamos nuestra capacidad de producción de elementos escenográfia </p>
+                            </div>
+                        </div>
+                    </article>
+
+                     <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2017.webp" alt="2017"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2017</span>
+                                <h3>Expansión</h3>
+                                <p> Aumentamos el parque decorativo de Resurrection Fest y comienza nuestro trabajo contrac con franquicias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2018.webp" alt="2018"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2018</span>
+                                <h3>Nuevo Equipamiento</h3>
+                                <p> Incorporamos un nuevo equipo de corte por hilo y proyección de poliurea y poliuretano.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2019.webp" alt="2019"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2019</span>
+                                <h3>Nuevos Socios</h3>
+                                <p> Empezamos a trabajar con <strong>Mercadona</strong> en la fabricación de rótulos y vinilos para Galicia y Asturias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+    <article class="timeline-slide slide-2020">
+    <div class="slide-double-grid">
+        <div class="double-column">
+            <div class="slide-image">
+                <img src="imagen/2020.webp" alt="Proyectos 2020">
+            </div>
+            <div class="slide-content">
+                <span class="year-label">2020</span>
+                <h3>Pandemia</h3>
+                <p><strong>Arden nuestras instalaciones</strong> el 31 de Marzo, en pleno proceso de fabricación de máscaras para donación.</p>
+            </div>
+        </div>
+
+        <div class="double-column">
+            <div class="slide-image">
+                <img src="imagen/2020-0.webp" alt="Innovación 2020">
+            </div>
+            <div class="slide-content">
+                <span class="year-label">2020</span>
+                <h3>Ave Fenix</h3>
+                <p><strong>Empezamos de 0</strong> gracias al apoyo y confianza de nuestros clientes. Fabricamos miles de mamparas de protección.</p>
+            </div>
+        </div>
+    </div>
+</article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2021.webp" alt="2021"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2021</span>
+                                <h3>Recuperación</h3>
+                                <p> <strong>Aumentamos</strong> nuestro <strong>parque de maquinaria</strong>, plegadora, cizalla de metal, envolvedora, mesa de aplicación...</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2022.webp" alt="2022"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2022</span>
+                                <h3>Más Socios</h3>
+                                <p> Realizamos varios trabajos de <strong>escenografia y ambientacion</strong> para nuestra productora <strong>VacaFilms</strong></p>
+                            </div>
+                        </div>
+                    </article>
+
+                     <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2023.webp" alt="2023"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2023</span>
+                                <h3>Más Proyectos</h3>
+                                <p> Trabajo de <strong>escenografia y ambientación</strong> para campaña de la fiesta de reyes de <strong>Pontevedra.</strong> </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2024.webp" alt="2024"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2024</span>
+                                <h3>Interiorismo</h3>
+                                <p> Un año de <strong>interiorismo.</strong> Hemos realizado varios proyectos de <strong>ambientación y remodelación interior</strong> </p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-slide">
+                        <div class="slide-grid">
+                            <div class="slide-image"><img src="imagen/2025.webp" alt="2025"></div>
+                            <div class="slide-content">
+                                <span class="year-label">2025</span>
+                                <h3>Nueva Nave</h3>
+                                <p> Nos trasladamos. Aumentamos nuestro espacio de trabajo e iniciamos nuevas colaboraciones y proyectos </p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="team-section">
+    <div class="container">
+        <h2 class="team-title">El equipo</h2>
+        
+        <div class="team-grid">
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Mónica.webp" alt="Mónica R. Tresguerres">
+                </div>
+                <div class="team-info">
+                    <h3>Mónica R. Tresguerres</h3>
+                    <p class="role">Gerente</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Alberto.webp" alt="Alberto García">
+                </div>
+                <div class="team-info">
+                    <h3>Alberto García</h3>
+                    <p class="role">Director Comercial, Coordinación de Proyectos</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Eugenio.jpg" alt="Eugenio Maseda">
+                </div>
+                <div class="team-info">
+                    <h3>Eugenio Maseda</h3>
+                    <p class="role">Jefe de producción, Diseño de producto y Coordinador de Seguridad</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/María.webp" alt="María Elvira Moirón">
+                </div>
+                <div class="team-info">
+                    <h3>María Elvira Moirón</h3>
+                    <p class="role">Dpto. comercial y administración</p>
+                </div>
+            </article>
+
+
+             <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Jeremy.webp" alt="Jeremy">
+                </div>
+                <div class="team-info">
+                    <h3>Jeremy</h3>
+                    <p class="role">Producción y montaje</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Diego.webp" alt="Diego">
+                </div>
+                <div class="team-info">
+                    <h3>Diego</h3>
+                    <p class="role">Diseño y aplicación</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/David.webp" alt="David">
+                </div>
+                <div class="team-info">
+                    <h3>David Suarez</h3>
+                    <p class="role">Escultor, Escenografía</p>
+                </div>
+            </article>
+
+            <article class="team-card">
+                <div class="team-image-wrapper">
+                    <img src="imagen/Irene.webp" alt="María Elvira Moirón">
+                </div>
+                <div class="team-info">
+                    <h3>Irene Maseda</h3>
+                    <p class="role">Escenografía</p>
+                </div>
+            </article>
+
+            </div>
+    </div>
+</section>
+
+<section class="location-section">
+    <div class="container">
+        <h2 class="location-title">Estamos aquí</h2>
+        
+        <div class="location-info">
+            <p class="address">Muiños 11, San Pedro - 27866 Viveiro (Lugo)</p>
+            <div class="contact-methods">
+                <a href="tel:982989110" class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    982989110
+                </a>
+                <a href="tel:658769126" class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                    658769126
+                </a>
+            </div>
+        </div>
+
+        <div class="map-container">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2887.9432061354764!2d-7.595377093132596!3d43.62854099999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd321a950553e0b3%3A0xb14ff8945459f4e5!2sSIGNO%20Creaciones!5e0!3m2!1ses!2ses!4v1776417715809!5m2!1ses!2ses" width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="imagen/logo 2026.png" alt="Signo Creaciones" style="width:150px">
+                <p>Ideamos, diseñamos y fabricamos elementos visuales con impacto.</p>
+            </div>
+            <nav class="footer-nav">
+                <p class="footer-title">Secciones</p>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="SobreNosotros.html">Nosotros</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
